@@ -9,7 +9,7 @@ Fitur: timer game MM:SS hitung mundur (preset 00:30, 05:00, 10:00, 15:00), skor 
 | Nama | NIM | Peran |
 | --- | --- | --- |
 | Ramanda Nur Hidayat | 101032580006 | RTL Designer |
-| Alvino Fernodien Tanra | 101032480011 | Verification Engineer |
+| Alvino Fernodien Tanra | 101032580011 | Verification Engineer |
 | M. Ilman Nafian Alvalery | 101032300250 | Physical Designer |
 
 ## Ringkasan hasil
