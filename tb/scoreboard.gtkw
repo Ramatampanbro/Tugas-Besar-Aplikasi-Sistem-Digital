@@ -1,0 +1,35 @@
+[*] GTKWave save file - scoreboard7seg (sinyal untuk Gambar 6.1 - 6.3)
+[*] Buka dengan: gtkwave tb/waves/tb_scoreboard_core.vcd tb/scoreboard.gtkw
+[dumpfile] "tb/waves/tb_scoreboard_core.vcd"
+[timestart] 0
+[treeopen] tb_scoreboard_core.
+[treeopen] tb_scoreboard_core.dut.
+@200
+-Output display
+@22
+tb_scoreboard_core.seg[6:0]
+tb_scoreboard_core.an[3:0]
+@28
+tb_scoreboard_core.buzzer
+tb_scoreboard_core.run_led
+@200
+-FSM dan timer
+@28
+tb_scoreboard_core.dut.u_fsm.state[1:0]
+@24
+tb_scoreboard_core.dut.u_timer.s_t[3:0]
+tb_scoreboard_core.dut.u_timer.s_o[3:0]
+@200
+-Skor HOME
+@24
+tb_scoreboard_core.dut.u_home.tens[3:0]
+tb_scoreboard_core.dut.u_home.ones[3:0]
+@200
+-Tombol dan debounce
+@28
+tb_scoreboard_core.btn_start
++{press_start} tb_scoreboard_core.dut.u_db_start.press
+tb_scoreboard_core.btn_home
++{press_home} tb_scoreboard_core.dut.u_db_home.press
+[pattern_trace] 1
+[pattern_trace] 0

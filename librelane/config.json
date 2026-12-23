@@ -1,0 +1,18 @@
+{
+  "DESIGN_NAME": "scoreboard_core",
+  "VERILOG_FILES": [
+    "dir::../src/sb_sync2.sv",
+    "dir::../src/sb_strobe.sv",
+    "dir::../src/sb_debounce.sv",
+    "dir::../src/sb_fsm.sv",
+    "dir::../src/sb_tick.sv",
+    "dir::../src/sb_timer.sv",
+    "dir::../src/sb_score.sv",
+    "dir::../src/sb_display.sv",
+    "dir::../src/scoreboard_core.sv"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 55
+}

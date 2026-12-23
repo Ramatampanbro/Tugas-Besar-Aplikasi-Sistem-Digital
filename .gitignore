@@ -1,0 +1,10 @@
+build/
+fpga/basys3/out/
+fpga/de10lite/output_files/
+fpga/de10lite/db/
+fpga/de10lite/incremental_db/
+librelane/runs/
+# *.vcd tidak diabaikan: waveform disimpan sebagai bukti verifikasi
+__pycache__/
+fpga/oss/sb.json
+fpga/oss/yosys.log

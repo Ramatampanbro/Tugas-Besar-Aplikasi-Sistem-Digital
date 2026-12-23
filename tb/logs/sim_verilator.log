@@ -1,0 +1,31 @@
+== tb_scoreboard_core : vektor tb/vectors/all.vec ==
+[PASS] 01_reset_idle_preview              cycles=160
+[PASS] 02_start_pause_resume_reset        cycles=516
+[PASS] 03_pause_then_reset                cycles=276
+[PASS] 04_score_up_down                   cycles=448
+[PASS] 05_score_saturation_99             cycles=3264
+[PASS] 06_time_up_blink_buzzer_lock       cycles=1572
+[PASS] 07_reset_in_idle_clears_score      cycles=192
+[PASS] 08_debounce_glitch_and_bounce      cycles=304
+[PASS] 09_bcd_borrow_minutes              cycles=2772
+[PASS] 10_random_ops                      cycles=18604
+== Coverage state FSM ==
+  S_IDLE    visited 7590 cycles     OK
+  S_RUN     visited 13215 cycles     OK
+  S_PAUSE   visited 6987 cycles     OK
+  S_TIMEUP  visited 316 cycles     OK
+== Coverage transisi FSM ==
+  S_IDLE    -> S_RUN     16 kali     OK
+  S_IDLE    -> S_IDLE    6 kali     OK
+  S_RUN     -> S_PAUSE   35 kali     OK
+  S_RUN     -> S_TIMEUP  2 kali     OK
+  S_RUN     -> S_IDLE    7 kali     OK
+  S_PAUSE   -> S_RUN     29 kali     OK
+  S_PAUSE   -> S_IDLE    5 kali     OK
+  S_TIMEUP  -> S_IDLE    2 kali     OK
+== Ringkasan: 10 skenario, 0 gagal, 28108 siklus dicek, 0 mismatch, 0 item coverage terlewat ==
+TEST PASSED
+- tb/tb_scoreboard_core.sv:151: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 563us; walltime 0.044 s; speed 13.847 ms/s
+- Verilator: cpu 0.041 s on 1 threads; allocated 7 MB
